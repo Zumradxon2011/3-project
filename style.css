@@ -1,0 +1,31 @@
+body{
+    background-color: #2d4f4c;
+}
+.qq{
+  background-color: #3b1f1f;
+  color: white;
+  font-size: 23px;  
+  text-align: center;
+  margin: 20px auto;
+  width: 430px;
+  height: 20px;
+  padding: 3px 0;
+  padding-top: 2px;
+  padding-bottom: 80px;
+  margin-bottom: 50px;
+  font-family:Inter ;
+}
+.ww{
+    background-color: black;
+    border: 5px solid red;
+    width: fit-content ;
+    margin: 20px auto;
+}
+.ee{
+    background-color: #50fdd3;
+    color: black;
+    font-weight: bold;
+    padding: 15px 25px;
+    margin: 20px 30px;
+    font-family:Inter ;   
+}
